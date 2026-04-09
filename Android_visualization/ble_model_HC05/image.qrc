@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/">
+        <file>tubiao/genggui.png</file>
+        <file>tubiao/kabi.png</file>
+        <file>tubiao/pikaqiu.png</file>
+        <file>tubiao/shuijiao.png</file>
+        <file>tubiao/zhongzi.png</file>
+        <file>tubiao/kedaya.jpg</file>
+        <file>tubiao/logo.png</file>
+        <file>tubiao/gaga_1.png</file>
+        <file>tubiao/jienigui_1.png</file>
+        <file>tubiao/pikaqiu_1.png</file>
+        <file>tubiao/zhongzi_1.png</file>
+        <file>tubiao/shuijiao_1.png</file>
+        <file>tubiao/fendudu.png</file>
+        <file>tubiao/shuimianbili.png</file>
+        <file>tubiao/bili.png</file>
+    </qresource>
+</RCC>

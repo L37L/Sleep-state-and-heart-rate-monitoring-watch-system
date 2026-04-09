@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="ble_model_HC05"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="msvc8"/>
+		<Option virtualFolders="CMake Files\;CMake Files\QT\;CMake Files\QT\QT\;CMake Files\QT\QT\5.14.2\;CMake Files\QT\QT\5.14.2\msvc2017_64\;CMake Files\QT\QT\5.14.2\msvc2017_64\lib\;CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\;CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5\;CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Widgets\;CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\;CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Core\;CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Bluetooth\;CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5PrintSupport\;CMake Files\libtorch\;CMake Files\libtorch\share\;CMake Files\libtorch\share\cmake\;CMake Files\libtorch\share\cmake\Torch\;CMake Files\libtorch\share\cmake\Caffe2\;CMake Files\libtorch\share\cmake\Caffe2\public\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v all"/>
+					<CompileFile command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+					<DistClean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="ble_model_HC05">
+				<Option output="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="msvc8"/>
+				<Compiler>
+					<Add option="-DQT_CORE_LIB"/>
+					<Add option="-DQT_NO_DEBUG"/>
+					<Add option="-DQT_WIDGETS_LIB"/>
+					<Add option="-DQT_GUI_LIB"/>
+					<Add option="-DQT_BLUETOOTH_LIB"/>
+					<Add option="-DQT_PRINTSUPPORT_LIB"/>
+					<Add option="-DUSE_DISTRIBUTED"/>
+					<Add option="-DUSE_C10D_GLOO"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/ble_model_HC05"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05_autogen/include"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/."/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/include"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/include/torch/csrc/api/include"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtCore"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/./mkspecs/win32-msvc"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtWidgets"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtGui"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtANGLE"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtBluetooth"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtPrintSupport"/>
+					<Add directory="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.16.27023\include"/>
+					<Add directory="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\include"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v ble_model_HC05"/>
+					<CompileFile command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+					<DistClean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="ble_model_HC05/fast">
+				<Option output="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="msvc8"/>
+				<Compiler>
+					<Add option="-DQT_CORE_LIB"/>
+					<Add option="-DQT_NO_DEBUG"/>
+					<Add option="-DQT_WIDGETS_LIB"/>
+					<Add option="-DQT_GUI_LIB"/>
+					<Add option="-DQT_BLUETOOTH_LIB"/>
+					<Add option="-DQT_PRINTSUPPORT_LIB"/>
+					<Add option="-DUSE_DISTRIBUTED"/>
+					<Add option="-DUSE_C10D_GLOO"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/ble_model_HC05"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05_autogen/include"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/."/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/include"/>
+					<Add directory="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/include/torch/csrc/api/include"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtCore"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/./mkspecs/win32-msvc"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtWidgets"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtGui"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtANGLE"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtBluetooth"/>
+					<Add directory="D:/QT/QT/5.14.2/msvc2017_64/include/QtPrintSupport"/>
+					<Add directory="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.16.27023\include"/>
+					<Add directory="C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\include"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt"/>
+					<Add directory="C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v ble_model_HC05/fast"/>
+					<CompileFile command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+					<DistClean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v edit_cache"/>
+					<CompileFile command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+					<DistClean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v rebuild_cache"/>
+					<CompileFile command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+					<DistClean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="ble_model_HC05_autogen">
+				<Option working_dir="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v ble_model_HC05_autogen"/>
+					<CompileFile command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v &quot;$file&quot;"/>
+					<Clean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+					<DistClean command="C:/PROGRA~2/MICROS~4/2022/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/globalData.cpp">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/globalData.h">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/image.qrc">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/logo.rc">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/main.cpp">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/model.h">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/qcustomplot.cpp">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/qcustomplot.h">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/sleep_stage.cpp">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/sleep_stage.h">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/sleep_stage.ui">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/torch_utils.h">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/widget.cpp">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/widget.h">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/widget.ui">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/模拟数据.txt">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05_autogen/EWIEGA46WW/qrc_image.cpp">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05_autogen/EWIEGA46WW/qrc_image.cpp.rule">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05_autogen/include/ui_sleep_stage.h">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05_autogen/include/ui_widget.h">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/build-ble_model_HC05-Desktop_Qt_5_14_2_MSVC2017_64bit-Release/ble_model_HC05_autogen/mocs_compilation.cpp">
+			<Option target="ble_model_HC05"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/image.qrc">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5/Qt5Config.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5/Qt5ConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5/Qt5ModuleLocation.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Widgets\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfigExtras.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Widgets\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Widgets\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5WidgetsMacros.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Widgets\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Widgets/Qt5Widgets_QWindowsVistaStylePlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Widgets\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5GuiConfig.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5GuiConfigExtras.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5GuiConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QGifPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QICNSPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QICOPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QJpegPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QMinimalIntegrationPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QOffscreenIntegrationPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QSvgIconPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QSvgPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QTgaPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QTiffPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QTuioTouchPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QVirtualKeyboardPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWbmpPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWebGLIntegrationPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWebpPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QWindowsIntegrationPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Gui/Qt5Gui_QXdgDesktopPortalThemePlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Gui\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreConfig.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreConfigExtras.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreConfigExtrasMkspecDir.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Core/Qt5CoreMacros.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Core\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Bluetooth/Qt5BluetoothConfig.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Bluetooth\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5Bluetooth/Qt5BluetoothConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5Bluetooth\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5PrintSupport/Qt5PrintSupportConfig.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5PrintSupport\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5PrintSupport/Qt5PrintSupportConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5PrintSupport\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/QT/QT/5.14.2/msvc2017_64/lib/cmake/Qt5PrintSupport/Qt5PrintSupport_QWindowsPrinterSupportPlugin.cmake">
+			<Option virtualFolder="CMake Files\QT\QT\5.14.2\msvc2017_64\lib\cmake\Qt5PrintSupport\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/share/cmake/Torch/TorchConfig.cmake">
+			<Option virtualFolder="CMake Files\libtorch\share\cmake\Torch\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/share/cmake/Torch/TorchConfigVersion.cmake">
+			<Option virtualFolder="CMake Files\libtorch\share\cmake\Torch\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/share/cmake/Caffe2/Caffe2Config.cmake">
+			<Option virtualFolder="CMake Files\libtorch\share\cmake\Caffe2\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/share/cmake/Caffe2/Caffe2Targets-release.cmake">
+			<Option virtualFolder="CMake Files\libtorch\share\cmake\Caffe2\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/share/cmake/Caffe2/Caffe2Targets.cmake">
+			<Option virtualFolder="CMake Files\libtorch\share\cmake\Caffe2\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/share/cmake/Caffe2/public/mkl.cmake">
+			<Option virtualFolder="CMake Files\libtorch\share\cmake\Caffe2\public\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/share/cmake/Caffe2/public/mkldnn.cmake">
+			<Option virtualFolder="CMake Files\libtorch\share\cmake\Caffe2\public\"/>
+		</Unit>
+		<Unit filename="E:/undergraduate_design/BlueTooth_software/ble_model_HC05/libtorch/share/cmake/Caffe2/public/utils.cmake">
+			<Option virtualFolder="CMake Files\libtorch\share\cmake\Caffe2\public\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>
